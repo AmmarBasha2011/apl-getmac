@@ -3,7 +3,7 @@
  "package": "getmac",
  "version": "1.0.0",
  "title": "مكتبة getmac للغة APL",
- "description": "مكتبة getmac للغة APL. كلمات عربية للغة APL تلف حزمة getmac.",
+ "description": "جلب عناوين MAC للأجهزة والشبكات بأسماء عربية: عبر ARP والواجهات المحلية.",
  "entry": "getmac_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
